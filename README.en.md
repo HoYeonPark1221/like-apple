@@ -13,7 +13,7 @@ It tunes SwiftUI animation, sizing (bezels, rounded corners, type) and platform 
 
 ## 1. Where it came from — Live Peninsula
 
-[**Live Peninsula**](https://www.live-peninsula.com) turns the Mac's notch into a home for music, timers, a file tray and volume/brightness indicators.
+[**Live Peninsula**](https://livepeninsula.com) turns the Mac's notch into a home for music, timers, a file tray and volume/brightness indicators.
 I built it alone, and from day one there was a single bar to clear: **it should look like Apple made it.**
 
 That bar turned out to live in very small numbers. Change the second decimal place of a spring and "premium" becomes "cheap".
